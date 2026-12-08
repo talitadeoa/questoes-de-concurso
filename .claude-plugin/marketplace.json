@@ -1,0 +1,6 @@
+{
+  "name": "questoes-de-concurso",
+  "owner": { "name": "Talita Araujo" },
+  "description": "Skills do Claude Code para extrair questões de provas de concurso em PDF.",
+  "plugins": [{ "name": "questoes-de-concurso", "source": "./" }]
+}

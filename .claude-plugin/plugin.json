@@ -1,0 +1,8 @@
+{
+  "name": "questoes-de-concurso",
+  "version": "0.1.0",
+  "description": "Extrai questões de provas de concurso em PDF (CEBRASPE/CESPE e similares) para JSON estruturado e Markdown de revisão.",
+  "author": { "name": "Talita Araujo" },
+  "license": "MIT",
+  "homepage": "https://github.com/talitadeoa/questoes-de-concurso"
+}
